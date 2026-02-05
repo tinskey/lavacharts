@@ -29,8 +29,8 @@
         "khill/datatableplus": "Adds extra features to DataTables such as csv and laravel collection parsing."
     },
     "require": {
-        "php": ">=5.4.0",
-        "nesbot/carbon": ">=1.14 <3.0"
+        "php": ">=7.4.0",
+        "nesbot/carbon": ">=2.72.6 || ^3.0"
     },
     "autoload": {
         "psr-4": {
